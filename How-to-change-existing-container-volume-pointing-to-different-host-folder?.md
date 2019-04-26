@@ -21,4 +21,6 @@ $ sudo ln -s /mnt/<myVolume> /var/lib/docker/volumes/<myVolume>/_data
 
 # restart container
 ```
+A more elegant way should be using [local persist plugin](https://github.com/MatchbookLab/local-persist)
 
+Both solutions will end up with the volume folder shows `999` as group owner. Some application might have issue with this still.
