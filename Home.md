@@ -7,3 +7,6 @@ vi
 
 docker
 * [[How to change existing container volume pointing to different host folder?]]
+
+virtual box
+* [[How to fix 'ln: creating symbolic link 'foo': Read-only file system' error?]]
