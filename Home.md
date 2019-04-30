@@ -7,6 +7,7 @@ vi
 
 docker
 * [[How to change existing container volume pointing to different host folder?]]
+* [[How to set environment variables on an already created docker container?]]
 
 virtual box
 * [[How to fix 'ln: creating symbolic link 'foo': Read-only file system' error?]]
