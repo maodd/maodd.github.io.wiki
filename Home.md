@@ -11,3 +11,6 @@ docker
 
 virtual box
 * [[How to fix 'ln: creating symbolic link 'foo': Read-only file system' error?]]
+
+firebase
+* [[How to run cloud function locally?]]
